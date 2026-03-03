@@ -7,7 +7,7 @@ public class AddTransactionPage {
 
 
 
-    public static Target BUTTON_ADD_TRANSACTION = Target.the("add transaction button").located(By.xpath("//button[contains(.,'Añadir transacción')]"));
+    public static Target BUTTON_ADD_TRANSACTION = Target.the("add transaction button").located(By.xpath("//button[contains(text(),'transac')]"));
     public static Target INPUT_DATE = Target.the("input date").located(By.xpath("//input[@type='date']"));
     public static Target INPUT_AMOUNT = Target.the("input amount").located(By.xpath("//input[@type='number']"));
     public static Target INPUT_DESCRIPTION = Target.the("input description").located(By.id("description"));
